@@ -226,7 +226,7 @@ header .fa-bars{
     padding: 2rem;
     display: flex;
     align-items: center;
-    flex: 1 1 25rem;
+    /* flex: 1 1 25rem; */
 
 }
 
@@ -248,8 +248,8 @@ header .fa-bars{
 
 .products .box-container{
     display: flex;
-    flex-wrap: wrap;
     gap: 1.5rem;
+    flex-wrap: wrap;
 }
 
 .products .box-container .box{
